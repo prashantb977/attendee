@@ -1,0 +1,119 @@
+Build a full-stack Smart Attendance System with the following specifications:
+
+📌 Title
+
+Smart Attendance System – AI-powered Face Recognition & Cloud Attendance Management
+
+📖 Description
+
+Develop a full-stack web application that automates student attendance using face recognition and provides a real-time cloud dashboard for teachers and administrators.
+
+Teachers can log in securely.
+
+Capture or upload classroom images/videos.
+
+System will use AI/ML (Google Cloud Vision API + Vertex AI) to detect and recognize student faces.
+
+Attendance is automatically marked in a cloud database.
+
+Dashboard should display real-time attendance, analytics charts, and downloadable reports.
+
+✅ Core Features
+
+Authentication
+
+Firebase Authentication (email/password login).
+
+Role-based access (Teacher, Admin).
+
+Student Management
+
+Register students with name, roll number, email, and profile photo.
+
+Store student data in Firestore or Cloud SQL.
+
+Attendance Capture
+
+Upload/capture classroom photo/video.
+
+Store media in Google Cloud Storage.
+
+Detect faces with Vision API → Recognize with Vertex AI.
+
+Update attendance records in Firestore/Cloud SQL.
+
+Dashboard (Web/Mobile)
+
+Real-time attendance (present/absent/late).
+
+Class-wise attendance summary.
+
+Daily, weekly, monthly analytics charts.
+
+Search, filter, and export reports (CSV/Excel).
+
+Analytics & Reports
+
+Use BigQuery + Looker Studio (or Chart.js/Recharts in frontend).
+
+Show charts: overall attendance %, most absent students, per-class stats.
+
+⚡ Optional Advanced Features
+
+Live video stream attendance (real-time).
+
+SMS/Email alerts to parents (via Firebase Cloud Messaging).
+
+Geofencing (attendance only inside classroom).
+
+Google Calendar integration.
+
+AI Emotion Recognition (student engagement).
+
+🛠 Tech Stack
+
+Frontend: React.js (Next.js optional) + TailwindCSS (or Material-UI).
+
+Mobile App (Optional): Flutter / React Native.
+
+Backend: Node.js + Express.js (or Firebase Cloud Functions).
+
+Database: Firebase Firestore (NoSQL) or Cloud SQL.
+
+Authentication: Firebase Authentication.
+
+AI/ML: Google Cloud Vision API + Vertex AI.
+
+Storage: Google Cloud Storage.
+
+Analytics: BigQuery + Looker Studio OR Chart.js/Recharts.
+
+🔄 Workflow
+
+Teacher/Admin logs in.
+
+Selects class → Uploads/Captures classroom photo/video.
+
+Image stored in Cloud Storage.
+
+Vision API detects faces → Vertex AI recognizes students.
+
+Attendance records saved in Firestore/Cloud SQL.
+
+Dashboard shows real-time attendance.
+
+Reports generated → Teacher/Admin can export CSV/Excel.
+
+📦 Deliverables
+
+Full stack web app with login, dashboard, student management, attendance capture.
+
+Cloud integration with Google Vision API + Firestore/SQL.
+
+Responsive frontend with clean UI/UX.
+
+Analytics dashboard with charts & reports.
+
+CSV/Excel export option.
+
+Documentation (README + setup guide).
